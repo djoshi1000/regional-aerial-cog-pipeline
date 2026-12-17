@@ -1,0 +1,30 @@
+{
+  "collection_title": "Regional aerial imagery",
+  "source_dirs": ["D:/Imagery/MrSID"],
+  "source_extensions": [".sid"],
+  "staging_dir": "E:/COG_Staging",
+  "control_dir": "D:/COG_Control",
+  "reference_raster": null,
+  "expected_native_inches": 6,
+  "batch_size": 100,
+  "workers": 4,
+  "threads_per_worker": 4,
+  "cache_gib_per_worker": 2,
+  "warp_memory_mib": 1024,
+  "min_free_gib": 30,
+  "temporary_gib_per_worker": 5,
+  "estimated_cog_gib_per_tile": 0.30,
+  "wait_for_space": true,
+  "poll_seconds": 30,
+  "max_untransferred_batches": 10000,
+  "duplicate_policy": "error",
+  "registered_name_policy": "skip",
+  "azure": {
+    "destination": "",
+    "azcopy": "",
+    "workers": 2,
+    "poll_seconds": 5,
+    "allow_size_only_existing": false,
+    "put_blob_size_mib": 256
+  }
+}
